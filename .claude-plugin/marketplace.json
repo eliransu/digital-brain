@@ -1,0 +1,25 @@
+{
+  "name": "digital-brain-marketplace",
+  "metadata": {
+    "description": "Claude + Obsidian knowledge companion marketplace",
+    "version": "1.0.0",
+    "author": {
+      "name": "eliransu",
+      "url": "https://github.com/eliransu"
+    }
+  },
+  "plugins": [
+    {
+      "name": "digital-brain",
+      "source": "./",
+      "description": "Claude + Obsidian knowledge companion. Sets up a persistent, compounding wiki vault. Covers memory management, session notetaking, knowledge organization, and agent context across projects.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/eliransu/digital-brain",
+      "author": {
+        "name": "eliransu",
+        "url": "https://github.com/eliransu"
+      }
+    }
+  ]
+}

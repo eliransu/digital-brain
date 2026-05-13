@@ -1,0 +1,10 @@
+{
+  "user_email": "you@example.com",
+  "slack_user_handle": "your-slack-handle",
+  "slack_hot_channels": [],
+  "calendar_id": "primary",
+  "linear_user_email": "you@example.com",
+  "linear_default_team_key": "TEAM",
+  "linear_default_team_id": "",
+  "linear_user_id": ""
+}

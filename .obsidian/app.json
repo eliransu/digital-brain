@@ -1,0 +1,24 @@
+{
+  "userIgnoreFilters": [
+    "agents/",
+    "bin/",
+    "commands/",
+    "docs/",
+    "hooks/",
+    "scripts/",
+    "skills/",
+    "tests/",
+    "_templates/",
+    "AGENTS.md",
+    "ATTRIBUTION.md",
+    "CHANGELOG.md",
+    "CLAUDE.md",
+    "GEMINI.md",
+    "LICENSE",
+    "Makefile",
+    "README.md",
+    "WIKI.md",
+    "Welcome.md"
+  ],
+  "promptDelete": false
+}

@@ -1,0 +1,35 @@
+{
+  "name": "digital-brain",
+  "version": "1.0.0",
+  "description": "Claude + Obsidian knowledge companion. Sets up a persistent, compounding wiki vault. Covers memory management, session notetaking, knowledge organization, and agent context across projects. Based on Andrej Karpathy's LLM Wiki pattern.",
+  "license": "MIT",
+  "author": {
+    "name": "eliransu",
+    "url": "https://github.com/eliransu"
+  },
+  "homepage": "https://github.com/eliransu/digital-brain",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eliransu/digital-brain.git"
+  },
+  "bugs": {
+    "url": "https://github.com/eliransu/digital-brain/issues"
+  },
+  "keywords": [
+    "obsidian",
+    "knowledge-base",
+    "wiki",
+    "memory",
+    "notetaker",
+    "second-brain",
+    "vault",
+    "markdown",
+    "cross-project",
+    "llm-wiki",
+    "karpathy",
+    "pkm",
+    "canvas",
+    "visual",
+    "template"
+  ]
+}

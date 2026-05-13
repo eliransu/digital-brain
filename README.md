@@ -7,6 +7,8 @@ Claude + Obsidian knowledge companion. A running notetaker that builds and maint
 
 Based on [Andrej Karpathy's LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). Markdown only — no build step, no compiled code, no runtime dependencies.
 
+> **This repo is a derivative of [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)** by [Agrici Daniel](https://github.com/AgriciDaniel) (AI Marketing Hub), MIT-licensed. The skill engine, vault scaffold, and DragonScale extension all originate from that project. See [`ATTRIBUTION.md`](ATTRIBUTION.md) for the full credit list. Go star the upstream first.
+
 ---
 
 ## What It Does
@@ -263,6 +265,14 @@ The default program works for general research. Override it for your domain.
 
 ---
 
+## Credits
+
+- Upstream: [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) — Agrici Daniel (AI Marketing Hub). The skill engine, vault scaffold, hooks, agents, commands, and the DragonScale Memory extension all originate here.
+- Pattern: [Karpathy's LLM Wiki gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f).
+- Related: [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills).
+
+Full details in [`ATTRIBUTION.md`](ATTRIBUTION.md).
+
 ## License
 
-MIT. See `LICENSE`.
+MIT. See `LICENSE`. The copyright notice retains Agrici Daniel (AI Marketing Hub) per the upstream license.
